@@ -1,0 +1,23 @@
+# Datos crudos del SNIIV (~300 MB): se descargan con 8_descargar_datos_sniiv.py
+db_sniiv/
+
+# Archivos intermedios que regenera 5_pipeline / reproducir_pipeline.py
+sniiv_2013_2025.csv
+sniiv_2013_2025_coord.csv
+sniiv_2013_2025_clean.csv
+sniiv_2016_2025_filtrado_repro.csv
+sniiv_2016_2025_prefiltro_repro.csv
+SNIIV_2016_2025.csv
+SNIIV_2016_2025_rango_umas.csv
+SNIIV_2016_2025_ACTUALIZADO_AGRUPADO.csv
+SNIIV_2016_2025_AGRUPADO_CORREGIDO.csv
+
+# Modelos entrenados
+*.pkl
+*.joblib
+modelo_ent/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

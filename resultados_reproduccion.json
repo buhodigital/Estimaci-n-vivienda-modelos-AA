@@ -1,0 +1,358 @@
+{
+  "registros_iniciales": 4515891,
+  "registros_por_anio_iniciales": {
+    "2013": 305121,
+    "2014": 318069,
+    "2015": 359224,
+    "2016": 344963,
+    "2017": 348813,
+    "2018": 416784,
+    "2019": 383373,
+    "2020": 357618,
+    "2021": 393133,
+    "2022": 332734,
+    "2023": 306502,
+    "2024": 323908,
+    "2025": 325649
+  },
+  "tras_dropna": 3237394,
+  "tras_modalidad": 2614646,
+  "eliminados_modalidad": 622748,
+  "tras_percentiles": 2603466,
+  "eliminados_percentiles": 11180,
+  "tras_isolation": 2603439,
+  "eliminados_isolation": 27,
+  "tras_2016": 2108109,
+  "uma_excluidos_inferior": 696270,
+  "uma_excluidos_superior": 582297,
+  "uma_excluidos_total": 1278567,
+  "tras_uma": 829542,
+  "uma_desglose_por_anio": {
+    "2016": {
+      "inferior": 72148,
+      "superior": 50642
+    },
+    "2017": {
+      "inferior": 73970,
+      "superior": 57613
+    },
+    "2018": {
+      "inferior": 78761,
+      "superior": 62865
+    },
+    "2019": {
+      "inferior": 74959,
+      "superior": 63721
+    },
+    "2020": {
+      "inferior": 72124,
+      "superior": 61453
+    },
+    "2021": {
+      "inferior": 81171,
+      "superior": 64253
+    },
+    "2022": {
+      "inferior": 70989,
+      "superior": 65914
+    },
+    "2023": {
+      "inferior": 64508,
+      "superior": 59840
+    },
+    "2024": {
+      "inferior": 71684,
+      "superior": 63122
+    },
+    "2025": {
+      "inferior": 35956,
+      "superior": 32874
+    }
+  },
+  "spearman": {
+    "año|cve_ent": -0.0215,
+    "año|cve_mun": -0.0213,
+    "año|ingresos_rango": 0.0612,
+    "año|vivienda_valor": 0.2499,
+    "año|monto": 0.4412,
+    "cve_ent|cve_mun": 0.2605,
+    "cve_ent|ingresos_rango": -0.0466,
+    "cve_ent|vivienda_valor": -0.0758,
+    "cve_ent|monto": -0.0763,
+    "cve_mun|ingresos_rango": -0.0318,
+    "cve_mun|vivienda_valor": -0.066,
+    "cve_mun|monto": -0.0675,
+    "ingresos_rango|vivienda_valor": 0.5109,
+    "ingresos_rango|monto": 0.5057,
+    "vivienda_valor|monto": 0.9419
+  },
+  "registros_por_entidad": [
+    {
+      "cve_ent": 15,
+      "entidad": "México",
+      "n": 73575,
+      "pct": 8.87
+    },
+    {
+      "cve_ent": 19,
+      "entidad": "Nuevo León",
+      "n": 57128,
+      "pct": 6.89
+    },
+    {
+      "cve_ent": 30,
+      "entidad": "Veracruz",
+      "n": 56921,
+      "pct": 6.86
+    },
+    {
+      "cve_ent": 14,
+      "entidad": "Jalisco",
+      "n": 52861,
+      "pct": 6.37
+    },
+    {
+      "cve_ent": 11,
+      "entidad": "Guanajuato",
+      "n": 39104,
+      "pct": 4.71
+    },
+    {
+      "cve_ent": 5,
+      "entidad": "Coahuila",
+      "n": 38317,
+      "pct": 4.62
+    },
+    {
+      "cve_ent": 9,
+      "entidad": "Ciudad de México",
+      "n": 36392,
+      "pct": 4.39
+    },
+    {
+      "cve_ent": 21,
+      "entidad": "Puebla",
+      "n": 34312,
+      "pct": 4.14
+    },
+    {
+      "cve_ent": 28,
+      "entidad": "Tamaulipas",
+      "n": 30498,
+      "pct": 3.68
+    },
+    {
+      "cve_ent": 26,
+      "entidad": "Sonora",
+      "n": 29923,
+      "pct": 3.61
+    },
+    {
+      "cve_ent": 8,
+      "entidad": "Chihuahua",
+      "n": 29753,
+      "pct": 3.59
+    },
+    {
+      "cve_ent": 13,
+      "entidad": "Hidalgo",
+      "n": 29101,
+      "pct": 3.51
+    },
+    {
+      "cve_ent": 25,
+      "entidad": "Sinaloa",
+      "n": 25555,
+      "pct": 3.08
+    },
+    {
+      "cve_ent": 22,
+      "entidad": "Querétaro",
+      "n": 24893,
+      "pct": 3.0
+    },
+    {
+      "cve_ent": 16,
+      "entidad": "Michoacán",
+      "n": 21698,
+      "pct": 2.62
+    },
+    {
+      "cve_ent": 24,
+      "entidad": "San Luis Potosí",
+      "n": 21498,
+      "pct": 2.59
+    },
+    {
+      "cve_ent": 17,
+      "entidad": "Morelos",
+      "n": 20062,
+      "pct": 2.42
+    },
+    {
+      "cve_ent": 23,
+      "entidad": "Quintana Roo",
+      "n": 19297,
+      "pct": 2.33
+    },
+    {
+      "cve_ent": 7,
+      "entidad": "Chiapas",
+      "n": 19285,
+      "pct": 2.32
+    },
+    {
+      "cve_ent": 2,
+      "entidad": "Baja California",
+      "n": 18891,
+      "pct": 2.28
+    },
+    {
+      "cve_ent": 31,
+      "entidad": "Yucatán",
+      "n": 18709,
+      "pct": 2.26
+    },
+    {
+      "cve_ent": 27,
+      "entidad": "Tabasco",
+      "n": 15196,
+      "pct": 1.83
+    },
+    {
+      "cve_ent": 1,
+      "entidad": "Aguascalientes",
+      "n": 14940,
+      "pct": 1.8
+    },
+    {
+      "cve_ent": 6,
+      "entidad": "Colima",
+      "n": 13153,
+      "pct": 1.59
+    },
+    {
+      "cve_ent": 10,
+      "entidad": "Durango",
+      "n": 12937,
+      "pct": 1.56
+    },
+    {
+      "cve_ent": 12,
+      "entidad": "Guerrero",
+      "n": 12301,
+      "pct": 1.48
+    },
+    {
+      "cve_ent": 20,
+      "entidad": "Oaxaca",
+      "n": 12100,
+      "pct": 1.46
+    },
+    {
+      "cve_ent": 29,
+      "entidad": "Tlaxcala",
+      "n": 11337,
+      "pct": 1.37
+    },
+    {
+      "cve_ent": 3,
+      "entidad": "Baja California Sur",
+      "n": 11188,
+      "pct": 1.35
+    },
+    {
+      "cve_ent": 32,
+      "entidad": "Zacatecas",
+      "n": 11110,
+      "pct": 1.34
+    },
+    {
+      "cve_ent": 18,
+      "entidad": "Nayarit",
+      "n": 10769,
+      "pct": 1.3
+    },
+    {
+      "cve_ent": 4,
+      "entidad": "Campeche",
+      "n": 6738,
+      "pct": 0.81
+    }
+  ],
+  "observaciones_agrupadas": 139069,
+  "tam_grupo": {
+    "min": 1,
+    "p25": 1.0,
+    "mediana": 3.0,
+    "media": 5.96,
+    "p75": 8.0,
+    "p90": 16.0,
+    "max": 81
+  },
+  "tam_grupo_bins": {
+    "1": 47738,
+    "2-5": 45932,
+    "6-20": 37555,
+    "21-100": 7844,
+    ">100": 0
+  },
+  "tam_grupo_bins_pct": {
+    "1": 34.33,
+    "2-5": 33.03,
+    "6-20": 27.0,
+    "21-100": 5.64,
+    ">100": 0.0
+  },
+  "n_entrenamiento": 111255,
+  "n_prueba": 27814,
+  "metricas": {
+    "RF": {
+      "r2_entrenamiento": 0.9815,
+      "r2_prueba": 0.9699,
+      "rmse_prueba": 187250,
+      "mape_prueba": 11.48
+    },
+    "DT": {
+      "r2_entrenamiento": 1.0,
+      "r2_prueba": 0.941,
+      "rmse_prueba": 262104,
+      "mape_prueba": 14.15
+    },
+    "LR": {
+      "r2_entrenamiento": 0.7034,
+      "r2_prueba": 0.7038,
+      "rmse_prueba": 587520,
+      "mape_prueba": 74.95
+    }
+  },
+  "cv": {
+    "RF": {
+      "r2_medio": 0.9702,
+      "sigma": 0.0003,
+      "r2_min": 0.9698,
+      "r2_max": 0.9706
+    },
+    "DT": {
+      "r2_medio": 0.9434,
+      "sigma": 0.0014,
+      "r2_min": 0.941,
+      "r2_max": 0.9448
+    },
+    "LR": {
+      "r2_medio": 0.7034,
+      "sigma": 0.0011,
+      "r2_min": 0.7019,
+      "r2_max": 0.7048
+    }
+  },
+  "importancia_rf": {
+    "año": 0.0652,
+    "cve_ent": 0.0083,
+    "cve_mun": 0.0093,
+    "modalidad": 0.0091,
+    "ingresos_rango": 0.0419,
+    "vivienda_valor": 0.8662
+  },
+  "registros_con_coordenadas": 829348
+}
